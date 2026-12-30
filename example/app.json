@@ -26,6 +26,22 @@
     "experiments": {
       "autolinkingModuleResolution": true,
       "tsconfigPaths": true
-    }
+    },
+    "plugins": [
+      [
+        "../app.plugin.js",
+        {
+          "usageDescription": "The example app checks local network access to show how the permission works."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "targetSdkVersion": 37
+          }
+        }
+      ]
+    ]
   }
 }
