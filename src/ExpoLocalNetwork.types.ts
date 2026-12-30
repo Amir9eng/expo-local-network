@@ -1,7 +1,7 @@
-export type ExpoLocalNetworkModuleEvents = {
-  onChange: (params: ChangeEventPayload) => void;
-};
+import type { PermissionResponse } from 'expo';
 
-export type ChangeEventPayload = {
-  value: string;
-};
+/**
+ * Expo's usual permission response: `status` is `granted`, `denied` or `undetermined`, and
+ * `canAskAgain` says whether `requestPermissionsAsync()` can still show the prompt.
+ */
+export type LocalNetworkPermissionResponse = PermissionResponse;

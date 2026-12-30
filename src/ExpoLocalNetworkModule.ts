@@ -1,9 +1,11 @@
 import { NativeModule, requireNativeModule } from 'expo';
 
-import { ExpoLocalNetworkModuleEvents } from './ExpoLocalNetwork.types';
+import type { LocalNetworkPermissionResponse } from './ExpoLocalNetwork.types';
 
-declare class ExpoLocalNetworkModule extends NativeModule<ExpoLocalNetworkModuleEvents> {
-  setValueAsync(value: string): Promise<void>;
+declare class ExpoLocalNetworkModule extends NativeModule {
+  isPermissionRequired(): boolean;
+  getPermissionsAsync(): Promise<LocalNetworkPermissionResponse>;
+  requestPermissionsAsync(): Promise<LocalNetworkPermissionResponse>;
 }
 
 export default requireNativeModule<ExpoLocalNetworkModule>('ExpoLocalNetwork');
