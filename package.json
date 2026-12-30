@@ -17,13 +17,22 @@
     "react-native",
     "expo",
     "expo-local-network",
-    "ExpoLocalNetwork"
+    "ExpoLocalNetwork",
+    "expo-module",
+    "local-network",
+    "local-network-permission",
+    "ACCESS_LOCAL_NETWORK",
+    "NSLocalNetworkUsageDescription",
+    "bonjour",
+    "permissions",
+    "android-17",
+    "config-plugin"
   ],
   "repository": "https://github.com/Amir9eng/expo-local-network",
   "bugs": {
     "url": "https://github.com/Amir9eng/expo-local-network/issues"
   },
-  "author": "amirmukhtar <57006331+Amir9eng@users.noreply.github.com> (https://github.com/Amir9eng)",
+  "author": "amirmukhtar (https://github.com/Amir9eng)",
   "license": "MIT",
   "homepage": "https://github.com/Amir9eng/expo-local-network#readme",
   "dependencies": {},
